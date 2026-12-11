@@ -25,7 +25,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la parte de arriba, cuando hago clic en "Proyectos", entonces la página baja hasta la sección de proyectos.
 - [ ] Dado que hice scroll hasta el final, cuando miro la parte superior de la pantalla, entonces el menú sigue visible.
 
-**Issue:** #
+**Issue:** #1
 
 ---
 
@@ -41,7 +41,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la sección "Habilidades", cuando la leo, entonces las habilidades están agrupadas en "Frontend" y "Herramientas".
 - [ ] Dado que estoy en el menú, cuando hago clic en "Habilidades", entonces la página baja hasta esa sección.
 
-**Issue:** #
+**Issue:** #2
 
 ---
 
@@ -57,7 +57,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en el pie de página, cuando miro los enlaces, entonces aparecen enlaces a GitHub y LinkedIn.
 - [ ] Dado que hago clic en un enlace de red, cuando el navegador abre el destino, entonces el enlace se muestra en una pestaña nueva.
 
-**Issue:** #
+**Issue:** #3
 
 ---
 
@@ -73,7 +73,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que hago clic en el enlace de una tarjeta, cuando el navegador abre el destino, entonces el repositorio aparece en una pestaña nueva.
 - [ ] Dado que reviso las tres tarjetas, cuando verifico sus enlaces, entonces las tres apuntan a direcciones de GitHub válidas.
 
-**Issue:** #
+**Issue:** #4
 
 ---
 
@@ -89,7 +89,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que navego en una pantalla pequeña, cuando desplazo horizontalmente, entonces no aparece scroll horizontal.
 - [ ] Dado que la página se muestra en celular, cuando uso el menú, entonces los enlaces son legibles y permiten llegar a cada sección.
 
-**Issue:** #
+**Issue:** #5
 
 ---
 
@@ -101,8 +101,8 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 **Criterios de aceptación:**
 
-- [ ] Dado que estoy cerca del inicio de la página, cuando cargo el portafolio, entonces el botón volver arriba permanece oculto.
+- [ ] Dado que estoy cerca del inicio de la página, cuando cargo el portafolio, entonces el botón permanece oculto.
 - [ ] Dado que hago scroll hacia abajo, cuando paso de 300 píxeles, entonces aparece el botón volver arriba.
 - [ ] Dado que el botón está visible, cuando hago clic sobre él, entonces la página vuelve suavemente a la parte superior.
 
-**Issue:** #
+**Issue:** #6
