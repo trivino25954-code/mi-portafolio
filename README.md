@@ -1,6 +1,6 @@
 # Mi portafolio
 
-Portafolio personal construido en el programa ADSO del SENA CDITI.
+
 
 ## Tecnologías
 
@@ -15,4 +15,4 @@ Abre `index.html` en tu navegador.
 
 ## Autor
 
-Aprendiz ADSO · [GitHub](https://github.com/trivino25954-code)
+juan manuel cobo · [GitHub](https://github.com/trivino25954-code)
